@@ -26,8 +26,11 @@ function toggleUser(){
     userGender.innerText=users[curid].gender;
 }
 function randomUser(){
-   fetch("http://randomuser.me/api/")
+   fetch("/api/random-user")
    .then(function(res){
+       if(!res.ok){
+           throw new Error("Unable to fetch random user");
+       }
        return res.json();
    })
    .then(function(data){
@@ -38,4 +41,8 @@ function randomUser(){
        const userImage=document.getElementById("user-image");
        userImage.src=data.results[0].picture.large;
    })
+   .catch(function(error){
+       console.error("Failed to load random user:",error);
+       document.getElementById("user-gender").innerText="Unable to load random user. Please try again.";
+   });
 }
