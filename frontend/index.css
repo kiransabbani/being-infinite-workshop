@@ -1,0 +1,12 @@
+button{
+    color: gray;
+    border-radius: 20px;
+    cursor: pointer;
+}
+body{
+    background-color: aqua;
+
+}
+h1{
+    color: chocolate;
+}
