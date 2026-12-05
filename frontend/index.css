@@ -1,12 +1,39 @@
 button{
-    color: gray;
+    color:white;
     border-radius: 20px;
     cursor: pointer;
+    background-color: black;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-bottom: 10px;
+    
 }
 body{
-    background-color: aqua;
+    background-color:rgb(202, 245, 198);
+    
+}
+#user-image{
+    height: 300px;
+    width:300px;
 
 }
-h1{
-    color: chocolate;
+#card{
+    border-style: solid;
+    width: 350px;
+    background-color:aliceblue;
+    border-radius: 30px;
+    border-width: 10px;
+    
+}
+#navbar{
+    border-style:solid;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    background-color: black;
+    
+}
+#navbar a{
+    padding-right: 100px;
+    text-decoration: none;
+    color: white;
 }
