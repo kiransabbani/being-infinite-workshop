@@ -37,3 +37,7 @@ body{
     text-decoration: none;
     color: white;
 }
+#login-button:hover{
+    border-radius: 5px;
+    cursor: pointer;
+}
